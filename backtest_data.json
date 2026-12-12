@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-12 01:45",
+  "fecha": "2026-12-12 06:54",
   "universo_total": 578,
   "global": {
-    "operaciones": 32929,
+    "operaciones": 32939,
     "acierto_pct": 36.9,
     "ganancia_media_pct": 7.14,
     "perdida_media_pct": -3.07,
@@ -12,7 +12,7 @@
   },
   "terciles": {
     "ADR bajo": {
-      "operaciones": 11557,
+      "operaciones": 11559,
       "acierto_pct": 36.7,
       "ganancia_media_pct": 4.96,
       "perdida_media_pct": -2.41,
@@ -22,7 +22,7 @@
       "rango_adr": "1.4%–2.4%"
     },
     "ADR medio": {
-      "operaciones": 10918,
+      "operaciones": 10909,
       "acierto_pct": 36.5,
       "ganancia_media_pct": 6.61,
       "perdida_media_pct": -2.96,
@@ -32,19 +32,19 @@
       "rango_adr": "2.4%–3.0%"
     },
     "ADR alto": {
-      "operaciones": 10454,
+      "operaciones": 10471,
       "acierto_pct": 37.5,
       "ganancia_media_pct": 10.05,
-      "perdida_media_pct": -3.92,
+      "perdida_media_pct": -3.91,
       "expectancia_pct": 1.32,
       "profit_factor": 1.54,
       "dias_medios": 14.0,
-      "rango_adr": "3.0%–9.2%"
+      "rango_adr": "3.0%–9.1%"
     }
   },
   "comparativa": {
-    "estrategia_mediana": 21.9,
-    "buyhold_mediana": 188.8,
+    "estrategia_mediana": 22.7,
+    "buyhold_mediana": 185.7,
     "pct_beat_buyhold": 9.3
   }
 }
