@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-12-11 06:56",
+  "fecha": "2026-12-12 01:45",
   "universo_total": 578,
   "global": {
-    "operaciones": 32925,
+    "operaciones": 32929,
     "acierto_pct": 36.9,
     "ganancia_media_pct": 7.14,
     "perdida_media_pct": -3.07,
@@ -12,7 +12,7 @@
   },
   "terciles": {
     "ADR bajo": {
-      "operaciones": 11556,
+      "operaciones": 11557,
       "acierto_pct": 36.7,
       "ganancia_media_pct": 4.96,
       "perdida_media_pct": -2.41,
@@ -22,9 +22,9 @@
       "rango_adr": "1.4%–2.4%"
     },
     "ADR medio": {
-      "operaciones": 10927,
+      "operaciones": 10918,
       "acierto_pct": 36.5,
-      "ganancia_media_pct": 6.6,
+      "ganancia_media_pct": 6.61,
       "perdida_media_pct": -2.96,
       "expectancia_pct": 0.53,
       "profit_factor": 1.28,
@@ -32,9 +32,9 @@
       "rango_adr": "2.4%–3.0%"
     },
     "ADR alto": {
-      "operaciones": 10442,
+      "operaciones": 10454,
       "acierto_pct": 37.5,
-      "ganancia_media_pct": 10.06,
+      "ganancia_media_pct": 10.05,
       "perdida_media_pct": -3.92,
       "expectancia_pct": 1.32,
       "profit_factor": 1.54,
