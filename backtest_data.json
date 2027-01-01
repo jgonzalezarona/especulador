@@ -1,8 +1,8 @@
 {
-  "fecha": "2027-01-01 16:52",
+  "fecha": "2027-01-01 21:09",
   "universo_total": 578,
   "global": {
-    "operaciones": 32877,
+    "operaciones": 32876,
     "acierto_pct": 36.7,
     "ganancia_media_pct": 7.16,
     "perdida_media_pct": -3.07,
@@ -32,7 +32,7 @@
       "rango_adr": "2.4%–3.1%"
     },
     "ADR alto": {
-      "operaciones": 10419,
+      "operaciones": 10418,
       "acierto_pct": 37.4,
       "ganancia_media_pct": 10.12,
       "perdida_media_pct": -3.93,
