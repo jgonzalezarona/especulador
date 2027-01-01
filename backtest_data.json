@@ -1,8 +1,8 @@
 {
-  "fecha": "2027-01-01 00:51",
+  "fecha": "2027-01-01 16:52",
   "universo_total": 578,
   "global": {
-    "operaciones": 32875,
+    "operaciones": 32877,
     "acierto_pct": 36.7,
     "ganancia_media_pct": 7.16,
     "perdida_media_pct": -3.07,
@@ -12,7 +12,7 @@
   },
   "terciles": {
     "ADR bajo": {
-      "operaciones": 11523,
+      "operaciones": 11524,
       "acierto_pct": 36.5,
       "ganancia_media_pct": 4.97,
       "perdida_media_pct": -2.41,
@@ -32,7 +32,7 @@
       "rango_adr": "2.4%–3.1%"
     },
     "ADR alto": {
-      "operaciones": 10418,
+      "operaciones": 10419,
       "acierto_pct": 37.4,
       "ganancia_media_pct": 10.12,
       "perdida_media_pct": -3.93,
